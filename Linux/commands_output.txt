@@ -1,0 +1,72 @@
+Linux Command Outputs - generated on Thu Dec  3 06:51:57 UTC 2026
+
+==================================================
+$ ls -la ~
+==================================================
+total 88
+drwxr-x--- 15 beast_1 beast_1  4096 Dec  3 06:51 .
+drwxr-xr-x  3 root    root     4096 Oct 29 04:30 ..
+-rw-------  1 beast_1 beast_1 10622 Oct 30 09:17 .bash_history
+-rw-r--r--  1 beast_1 beast_1   220 Oct 29 04:30 .bash_logout
+-rw-r--r--  1 beast_1 beast_1  3771 Oct 29 04:30 .bashrc
+drwxr-x---  4 beast_1 beast_1  4096 Oct 29 04:31 .cache
+drwxr-x---  5 beast_1 beast_1  4096 Nov 13 18:17 .config
+drwxr-xr-x  5 beast_1 beast_1  4096 Nov 13 18:18 .dartServer
+-rw-r--r--  1 beast_1 beast_1    69 Dec  3 06:51 .gitconfig
+drwxr-xr-x  3 beast_1 beast_1  4096 Nov 13 18:18 .local
+-rw-rw-r--  1 beast_1 beast_1     0 Dec  3 02:32 .motd_shown
+-rw-r--r--  1 beast_1 beast_1   807 Oct 29 04:30 .profile
+drwxr-xr-x  6 beast_1 beast_1  4096 Nov 13 18:17 .pub-cache
+drwxr-xr-x  2 beast_1 beast_1  4096 Dec  3 06:49 DeveloperPortfolio_Backups
+drwxr-xr-x  3 beast_1 beast_1  4096 Oct 30 07:07 Downloads
+drwxr-xr-x  2 beast_1 beast_1  4096 Nov 13 18:16 bin
+drwxr-xr-x  2 beast_1 beast_1  4096 Oct 30 07:07 cse103_backups
+drwxr-xr-x  3 beast_1 beast_1  4096 Oct 29 04:32 cse103_lab
+drwxr-xr-x 17 beast_1 beast_1  4096 Nov 13 18:15 flutter-wsl
+drwxr-xr-x  4 beast_1 beast_1  4096 Dec  3 02:34 portfolio_demo
+drwxrwxrwx 10 beast_1 beast_1  4096 Nov 13 18:22 zephyra_wsl
+
+==================================================
+$ ps aux | head -10
+==================================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24572 15612 ?        Ss   06:46   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  06:46   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   06:46   0:00 init-watcher
+root           7  0.0  0.0   3820  2288 hvc0     Sl+  06:46   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          44  0.0  0.2  50676 17248 ?        S<s  06:46   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22416 14480 ?        Ss   06:46   0:00 /usr/lib/systemd/systemd-resolved
+root          91  0.0  0.1  34880 12184 ?        Ss   06:46   0:00 /usr/lib/systemd/systemd-udevd
+root         106  0.0  0.0   2888  1932 ?        Ss   06:46   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         107  0.0  0.0   4472  3140 ?        Ss   06:46   0:00 /usr/sbin/cron -f -P
+
+==================================================
+$ df -h
+==================================================
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         475G  367G  109G  78% /usr/lib/wsl/drivers
+/dev/sdd       1007G  3.6G  953G   1% /
+none            3.9G   32K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  568K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             475G  367G  109G  78% /mnt/c
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+
+==================================================
+$ free -h
+==================================================
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       566Mi       7.0Gi       4.1Mi       182Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
