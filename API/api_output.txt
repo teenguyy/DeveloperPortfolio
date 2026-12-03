@@ -1,0 +1,12 @@
+Status code: 200
+
+--- GitHub Profile ---
+login        : teenguyy
+name         : Tanishk Choudhary
+public_repos : 8
+followers    : 0
+following    : 1
+created_at   : 2026-10-01T09:26:43Z
+html_url     : https://github.com/teenguyy
+
+Full response saved to response.json
