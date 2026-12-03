@@ -1,10 +1,10 @@
-# Beginner Developer Ecosystem Portfolio
+# DeveloperPortfolio
 
-**Name:** Tanishk Choudhary
-**Program:** B.Tech CSE (AI-ML), 1st Semester · K.R. Mangalam University
-**GitHub:** [teenguyy](https://github.com/teenguyy) | **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/tanishk-choudhary-275720430)
+**Tanishk Choudhary** · B.Tech CSE (AI-ML), Semester 1 · K.R. Mangalam University
 
-This repository is my capstone portfolio. It gathers evidence from all four semester labs: working on Linux, automating tasks with Bash, using Git and a web API, and building a professional developer profile.
+[GitHub Profile](https://github.com/teenguyy) · [LinkedIn](https://www.linkedin.com/in/tanishk-choudhary-275720430) · [Live Portfolio Website](https://teenguyy.github.io/DeveloperPortfolio)
+
+This repository is my first-semester capstone. It shows the core developer toolchain I learned this semester: working in Linux, automating tasks with Bash, using Git, GitHub and REST APIs, and presenting myself professionally online.
 
 ---
 
@@ -12,75 +12,72 @@ This repository is my capstone portfolio. It gathers evidence from all four seme
 
 ```
 DeveloperPortfolio/
-├── Linux/          Q1 (CO1): system profile and Linux command outputs
-├── ShellScripts/   Q2 (CO2): Bash automation scripts
-├── API/            Q3 (CO3): Python API script and JSON response
-├── Portfolio/      Q4 (CO4): resume, learning roadmap, LinkedIn screenshot
-├── Screenshots/    Supporting screenshots for every section
-└── README.md       This overview
+├── Linux/          Q1: system profile, binary conversion, command outputs
+├── ShellScripts/   Q2: sysinfo.sh and backup.sh automation scripts
+├── API/            Q3: GitHub and JSONPlaceholder API data, API summary
+├── Portfolio/      Q4: resume and learning roadmap
+├── Screenshots/    Proof screenshots for every section
+├── index.html      GitHub Pages portfolio website
+└── README.md       This file
 ```
 
 ---
 
-## Q1: Linux (CO1)
+## 1. Linux Commands & System Documentation (CO1)
 
-| File | What it contains |
-|------|------------------|
-| `collect_linux_info.sh` | Script that runs the commands and saves their output |
-| `system_profile.md` | OS, kernel, CPU, memory, disk and user details |
-| `command_outputs.txt` | Output of basic file, permission, process and search commands |
+| File | Contents |
+|------|----------|
+| [`Linux/system_profile.md`](Linux/system_profile.md) | Hardware/OS table (CPU, RAM, storage, kernel) and manual binary conversions (75 → 1001011, 110101 → 53) |
+| [`Linux/commands_output.txt`](Linux/commands_output.txt) | Output of `ls -la ~`, `ps aux \| head -10`, `df -h`, `free -h` |
+| [`Linux/collect_linux_info.sh`](Linux/collect_linux_info.sh) | Script that regenerates `commands_output.txt` |
 
-All commands were run on Ubuntu (WSL2) on my laptop. `run_all.sh` in the project root runs every task in order.
+![Linux commands](Screenshots/q1_linux_commands.png)
 
-Commands used include `uname`, `cat /etc/os-release`, `lscpu`, `free -h`, `df -h`, `whoami`, `ls -l`, `chmod`, `ps`, `grep`, `find` and `wc`.
-
-## Q2: Shell Scripts (CO2)
+## 2. Shell Scripting & Automation (CO2)
 
 | Script | Purpose |
 |--------|---------|
-| `sysinfo.sh` | Prints a quick system health report |
-| `backup.sh` | Creates a timestamped `.tar.gz` backup of a folder |
-| `file_organizer.sh` | Sorts files into folders by file type |
-
-Run any script with:
+| [`ShellScripts/sysinfo.sh`](ShellScripts/sysinfo.sh) | Report with my name, roll number, date, CPU, memory and top 3 processes by CPU |
+| [`ShellScripts/backup.sh`](ShellScripts/backup.sh) | Creates `~/DeveloperPortfolio_Backups/backup_YYYY-MM-DD_HH-MM-SS.tar.gz` and logs each run |
 
 ```bash
 chmod +x ShellScripts/*.sh
-./ShellScripts/sysinfo.sh
+./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt
+./ShellScripts/backup.sh ~/DeveloperPortfolio
 ```
 
-## Q3: API (CO3)
+![sysinfo.sh output](Screenshots/q2_sysinfo.png)
+![backup.sh demo](Screenshots/backup_demo.png)
 
-`fetch_api.py` calls the public **GitHub REST API** (`https://api.github.com/users/<username>`), prints a short summary and saves the full reply to `response.json`. It uses only the Python standard library.
+## 3. GitHub Repository & API Interaction (CO3)
+
+| File | Contents |
+|------|----------|
+| [`API/github_profile.json`](API/github_profile.json) | My GitHub profile from `api.github.com`, saved with curl |
+| [`API/sample_posts.json`](API/sample_posts.json) | 100 posts from JSONPlaceholder |
+| [`API/api_summary.md`](API/api_summary.md) | What a REST API is, status codes 200 and 404, and my jq filter explained |
 
 ```bash
-python3 API/fetch_api.py teenguyy
+curl https://api.github.com/users/teenguyy > API/github_profile.json
+cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'
 ```
 
-Version control: this project was built with Git, using small, meaningful commits (see the commit history).
+![Git log](Screenshots/q3_git_log.png)
+![API output](Screenshots/q3_api_output.png)
 
-## Q4: Professional Portfolio (CO4)
+## 4. Developer Portfolio & Career Roadmap (CO4)
 
-| File | Description |
-|------|-------------|
-| `Resume.pdf` | One-page professional resume |
-| `Roadmap.md` | Structured 12-month learning roadmap |
-| `linkedin_profile.png` | Screenshot of my LinkedIn profile |
+| File | Contents |
+|------|----------|
+| [`Portfolio/resume.pdf`](Portfolio/resume.pdf) | One-page technical resume |
+| [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md) | Semester-wise roadmap (Full-Stack track) |
+| [`index.html`](index.html) | Portfolio website, live at **https://teenguyy.github.io/DeveloperPortfolio** |
 
-## Screenshots
-
-The `Screenshots/` folder holds proof of each step: terminal output, scripts running, the API result and my GitHub and LinkedIn profiles.
+![GitHub profile](Screenshots/github_profile.png)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
 
 ---
 
-## Tools and Technologies
+## Tools Used
 
-Linux · Bash · Git · GitHub · Python 3 · REST APIs · JSON · Markdown
-
-## What I Learned
-
-- Navigating and managing a Linux system from the command line
-- Automating repetitive tasks with shell scripts
-- Tracking work with Git and publishing it on GitHub
-- Calling a web API and handling JSON data in Python
-- Documenting projects in Markdown and presenting myself professionally
+Ubuntu (WSL2) · Bash · Git · GitHub · GitHub Pages · curl · jq · Python 3 · HTML/CSS · Markdown

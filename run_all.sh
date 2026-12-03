@@ -1,65 +1,60 @@
 #!/bin/bash
-# run_all.sh - runs every portfolio task, pausing after each section for a screenshot.
+# run_all.sh - regenerates every output file for the capstone on this machine.
+# Author: Tanishk Choudhary
 # Usage (inside Ubuntu/WSL, from the DeveloperPortfolio folder): bash run_all.sh
+# It pauses after each step so you can take a screenshot.
 
 cd "$(dirname "$0")" || exit 1
-ROOT=$(pwd)
 
-pause() {
-    printf '\e]0;SCREENSHOT NOW: Win+PrtScn, then press Enter\a'
-    echo
-    read -r -p "--- press Enter to continue ---" _
-    clear
-}
+pause() { echo; read -r -p "--- take a screenshot if needed, then press Enter ---" _; clear; }
+section() { echo "=================================================="; echo "  $1"; echo "=================================================="; }
 
-section() {
-    echo "=================================================="
-    echo "  $1"
-    echo "=================================================="
-}
+chmod +x ShellScripts/*.sh Linux/*.sh
 
 clear
 # ---------- Q1 ----------
-section "Q1 | Linux system profile and commands"
-echo "\$ whoami";    whoami
-echo "\$ hostname";  hostname
-echo "\$ uname -a";  uname -a
-echo "\$ grep PRETTY_NAME /etc/os-release"; grep PRETTY_NAME /etc/os-release
-echo "\$ free -h";   free -h
-echo "\$ df -h /";   df -h /
-echo "\$ ls -l";     ls -l
+section "Q1 | system info + commands_output.txt"
+lscpu | grep -E "Model name|^CPU\(s\)|Core\(s\) per socket|Thread\(s\) per core"
+free -h
+lsblk -d -o NAME,SIZE,ROTA,TYPE
+uname -a
 echo
-echo "\$ bash Linux/collect_linux_info.sh"
-bash Linux/collect_linux_info.sh
+./Linux/collect_linux_info.sh
 pause
 
 # ---------- Q2 ----------
 section "Q2 | sysinfo.sh"
-mkdir -p ShellScripts/outputs
-bash ShellScripts/sysinfo.sh | tee ShellScripts/outputs/sysinfo_output.txt
+./ShellScripts/sysinfo.sh | tee ShellScripts/sysinfo_output.txt
 pause
 
-section "Q2 | file_organizer.sh and backup.sh"
-rm -rf ~/portfolio_demo && mkdir -p ~/portfolio_demo/sample_files
-touch ~/portfolio_demo/sample_files/{photo.jpg,notes.txt,report.pdf,song.mp3,script.py,archive.zip}
-cd ~/portfolio_demo || exit 1
-{
-  echo "\$ ls sample_files"; ls sample_files; echo
-  echo "\$ ./file_organizer.sh sample_files"; bash "$ROOT/ShellScripts/file_organizer.sh" sample_files; echo
-  echo "\$ ./backup.sh sample_files backups"; bash "$ROOT/ShellScripts/backup.sh" sample_files backups; echo
-  echo "\$ ls backups"; ls backups
-} 2>&1 | tee "$ROOT/ShellScripts/outputs/organizer_backup_output.txt"
-cd "$ROOT" || exit 1
+section "Q2 | backup.sh  (screenshot this -> Screenshots/backup_demo.png)"
+echo "\$ ./ShellScripts/backup.sh"
+./ShellScripts/backup.sh
+echo
+echo "\$ ./ShellScripts/backup.sh $(pwd)"
+./ShellScripts/backup.sh "$(pwd)"
+echo
+echo "\$ tail -3 ~/DeveloperPortfolio_Backups/backup.log"
+tail -3 ~/DeveloperPortfolio_Backups/backup.log
 pause
 
 # ---------- Q3 ----------
-section "Q3 | GitHub API (fetch_api.py)"
-cd API || exit 1
-python3 fetch_api.py teenguyy | tee api_output.txt
+section "Q3 | GitHub API + jq"
+command -v jq >/dev/null || { echo "jq missing: run  sudo apt install curl jq -y"; exit 1; }
+curl -s https://api.github.com/users/teenguyy > API/github_profile.json
+echo "\$ cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'"
+cat API/github_profile.json | jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}' | tee API/github_profile_fields.txt
 echo
-echo "\$ head -15 response.json"; head -15 response.json
-cd "$ROOT" || exit 1
+curl -s https://jsonplaceholder.typicode.com/posts > API/sample_posts.json
+echo "\$ cat API/sample_posts.json | jq length"
+cat API/sample_posts.json | jq length
+echo
+echo "Status codes:"
+echo "  github user        -> $(curl -s -o /dev/null -w '%{http_code}' https://api.github.com/users/teenguyy)"
+echo "  non-existent user  -> $(curl -s -o /dev/null -w '%{http_code}' https://api.github.com/users/this-user-does-not-exist-xyz-123)"
 pause
 
-printf '\e]0;Ubuntu\a'
-echo "All done. Screenshots are in your Pictures > Screenshots folder."
+section "Q3 | git log --oneline"
+git log --oneline
+echo
+echo "All outputs regenerated."
