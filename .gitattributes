@@ -1,0 +1,6 @@
+# Keep line endings Linux-style for scripts, and never alter binary files
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.pdf binary
+*.png binary
