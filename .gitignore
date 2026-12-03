@@ -1,3 +1,12 @@
-# Old sandbox test outputs, not part of the portfolio
-_old_*
+# Python
 __pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# macOS
+.DS_Store
+
+# Old test outputs, not part of the portfolio
+_old_*
