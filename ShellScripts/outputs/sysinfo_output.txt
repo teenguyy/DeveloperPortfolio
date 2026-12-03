@@ -1,0 +1,24 @@
+========== SYSTEM REPORT ==========
+Date      : Thu Dec  3 02:33:51 UTC 2026
+User      : beast_1
+Hostname  : BEAST-1
+OS        : Ubuntu 26.04.1 LTS
+Kernel    : 6.18.58.1-microsoft-standard-WSL2
+Uptime    : up 1 minute
+
+--- Memory ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       571Mi       6.6Gi       4.1Mi       590Mi       7.1Gi
+
+--- Disk (root) ---
+Used 3.4G of 1007G (1%)
+Disk usage is healthy
+
+--- Top 5 processes by memory ---
+USER PID %MEM% COMMAND
+root 288 0.4% /usr/bin/python3
+root 167 0.3% /usr/bin/python3
+root 44 0.2% /usr/lib/systemd/systemd-journald
+root 1 0.1% /sbin/init
+root 183 0.1% /usr/libexec/wsl-pro-service
+===================================

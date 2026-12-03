@@ -1,0 +1,24 @@
+$ ls sample_files
+archive.zip
+notes.txt
+photo.jpg
+report.pdf
+script.py
+song.mp3
+
+$ ./file_organizer.sh sample_files
+Moved archive.zip -> Archives/
+Moved notes.txt -> Documents/
+Moved photo.jpg -> Images/
+Moved report.pdf -> Documents/
+Moved script.py -> Code/
+Moved song.mp3 -> Music/
+Done. 6 file(s) organized.
+
+$ ./backup.sh sample_files backups
+Backup created: backups/sample_files_backup_20261203_023406.tar.gz
+Size: 4.0K
+
+$ ls backups
+backup.log
+sample_files_backup_20261203_023406.tar.gz
