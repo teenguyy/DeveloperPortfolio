@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tanishk Choudhary | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Tanishk Choudhary, B.Tech CSE (AI-ML) student at K.R. Mangalam University.">
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #171a23;
+      --line: #262a36;
+      --text: #e6e8ee;
+      --muted: #9aa1b2;
+      --accent: #5eead4;
+      --accent-dim: rgba(94, 234, 212, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(15, 17, 23, 0.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+    nav .logo { font-weight: 700; color: var(--text); }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul a { color: var(--muted); font-size: 0.95rem; }
+    nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+    header { padding: 96px 0 72px; border-bottom: 1px solid var(--line); }
+    header .hello { color: var(--accent); font-family: Consolas, monospace; margin-bottom: 12px; }
+    header h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.15; margin-bottom: 16px; }
+    header .sub { font-size: 1.15rem; color: var(--muted); }
+    header .sub strong { color: var(--text); font-weight: 600; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .meta span {
+      border: 1px solid var(--line); border-radius: 999px;
+      padding: 4px 14px; font-size: 0.9rem; color: var(--muted);
+    }
+
+    section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 1.5rem; margin-bottom: 20px; }
+    h2::before { content: "# "; color: var(--accent); font-family: Consolas, monospace; }
+    p { color: var(--muted); }
+    p + p { margin-top: 12px; }
+
+    .skill-group { margin-bottom: 18px; }
+    .skill-group h3 { font-size: 0.95rem; color: var(--text); margin-bottom: 8px; font-weight: 600; }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      background: var(--accent-dim); color: var(--accent);
+      border: 1px solid rgba(94, 234, 212, 0.3);
+      padding: 4px 12px; border-radius: 6px; font-size: 0.88rem;
+    }
+
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; padding: 24px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .card ul { margin: 12px 0 16px 20px; color: var(--muted); }
+    .card .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .card .tags span { font-family: Consolas, monospace; font-size: 0.82rem; color: var(--muted); }
+    .btn {
+      display: inline-block; padding: 8px 18px; border-radius: 8px;
+      border: 1px solid var(--accent); color: var(--accent); font-weight: 600;
+    }
+    .btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
+
+    .contact-list { list-style: none; display: grid; gap: 12px; }
+    .contact-list li {
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 10px; padding: 14px 18px;
+    }
+    .contact-list .label { color: var(--muted); }
+
+    footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+
+    @media (max-width: 600px) {
+      nav ul { gap: 12px; }
+      nav ul a { font-size: 0.85rem; }
+      header { padding: 64px 0 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a href="#" class="logo">TC</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header>
+    <div class="wrap">
+      <p class="hello">$ whoami</p>
+      <h1>Tanishk Choudhary</h1>
+      <p class="sub">B.Tech CSE (AI-ML) student at <strong>K.R. Mangalam University</strong></p>
+      <div class="meta">
+        <span>Batch 2026–2030</span>
+        <span>Semester 1</span>
+        <span>Aspiring Full-Stack Developer</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="wrap">
+        <h2>About Me</h2>
+        <p>I'm a first-year Computer Science (AI-ML) student who likes building practical things people can actually use. This semester I learned to work in Linux, automate tasks with Bash, manage my code with Git and GitHub, and pull real data from REST APIs.</p>
+        <p>Outside class I build web apps with React and Supabase, and I worked on an IoT accident-detection system with a team. My goal is to become a full-stack developer and later bring AI features into the apps I build.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="badges">
+            <span class="badge">Python</span>
+            <span class="badge">JavaScript</span>
+            <span class="badge">TypeScript</span>
+            <span class="badge">Bash</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <div class="badges">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">React</span>
+            <span class="badge">Next.js</span>
+            <span class="badge">Tailwind CSS</span>
+            <span class="badge">Supabase</span>
+            <span class="badge">Firebase</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <div class="badges">
+            <span class="badge">Linux</span>
+            <span class="badge">Git</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">VS Code</span>
+            <span class="badge">REST APIs</span>
+            <span class="badge">curl &amp; jq</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="card">
+          <h3>DeveloperPortfolio</h3>
+          <p>My first-semester capstone repository. It brings together everything I learned about the developer toolchain, from the terminal to a live website.</p>
+          <ul>
+            <li>Linux system profile and manual binary conversions</li>
+            <li>Bash scripts for a system report and timestamped folder backups</li>
+            <li>GitHub and JSONPlaceholder API data fetched with curl and parsed with jq</li>
+            <li>Resume, learning roadmap and this GitHub Pages site</li>
+          </ul>
+          <div class="tags">
+            <span>#linux</span><span>#bash</span><span>#git</span><span>#rest-api</span><span>#html-css</span>
+          </div>
+          <a class="btn" href="https://github.com/teenguyy/DeveloperPortfolio" target="_blank" rel="noopener">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <ul class="contact-list">
+          <li>
+            <span class="label">GitHub</span>
+            <a href="https://github.com/teenguyy" target="_blank" rel="noopener">github.com/teenguyy</a>
+          </li>
+          <li>
+            <span class="label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/tanishk-choudhary-275720430" target="_blank" rel="noopener">linkedin.com/in/tanishk-choudhary-275720430</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Tanishk Choudhary · Hosted on GitHub Pages</div>
+  </footer>
+
+</body>
+</html>
