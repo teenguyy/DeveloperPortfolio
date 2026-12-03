@@ -1,90 +1,557 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/teenguyy)
->> /Border [ 0 0 0 ] /Rect [ 137.8225 726.7701 234.706 739.3701 ] /Subtype /Link /Type /Annot
+/Annots [ 5 0 R 6 0 R 7 0 R ]
+/Contents 8 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 9 0 R
+/F1-0 10 0 R
+/F2 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/tanishk-choudhary-275720430)
->> /Border [ 0 0 0 ] /Rect [ 243.274 726.7701 457.453 739.3701 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057teenguyy)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 137.8225 726.7701 234.706 739.3701 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
-/Annots [ 4 0 R 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057tanishk\055choudhary\055275720430)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 243.274 726.7701 457.453 739.3701 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057teenguyy\057DeveloperPortfolio)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 109.348 58.37 304.378 71.37 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/Author (Tanishk Choudhary) /CreationDate (D:20261203075609+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261203075609+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Tanishk Choudhary - Resume) /Trapped /False
+/Length 8693
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 57.02362 767.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL 137.9292 0 Td (Tanishk Choudhary) Tj T* -137.9292 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 753.3701 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL 102.4079 0 Td (B.Tech CSE \(AI-ML\) Student | Aspiring Software Developer) Tj T* -102.4079 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 739.3701 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 3.5 Tm /F1 10.5 Tf 14 TL 122.8829 0 Td (choudharyshrey13@gmail.com | +91 94662 56572) Tj T* -122.8829 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.3701 cm
+q
+BT 1 0 0 1 0 3.5 Tm 80.79892 0 Td 14 TL /F1 10.5 Tf .121569 .227451 .372549 rg (github.com/teenguyy) Tj .333333 .333333 .333333 rg ( | ) Tj .121569 .227451 .372549 rg (linkedin.com/in/tanishk-choudhary-275720430) Tj T* -80.79892 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.3701 cm
+Q
+q
+1 0 0 1 57.02362 696.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 693.3701 cm
+q
+1 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 628.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 11 Tf 15 TL (First-year B.Tech CSE \(AI-ML\) student who enjoys building practical web projects. Comfortable) Tj T* (with Python and modern web development, and has built full-stack web apps with React and) Tj T* (Supabase as well as an IoT road-safety system. Looking to grow through internships, hackathons) Tj T* (and open-source work.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 603.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 600.3701 cm
+q
+1 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 51.02362 579.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 11 Tf 15 TL (K.R. Mangalam University) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 44.41716 0 Td (1st Semester \(ongoing\)) Tj T* -44.41716 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 564.3701 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (Bachelor of Technology, Computer Science and Engineering \(AI-ML\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 539.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 536.3701 cm
+q
+1 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 516.3701 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 12 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Programming:) Tj /F1 11 Tf ( Python, JavaScript, TypeScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 501.3701 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 12 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Web Development:) Tj /F1 11 Tf ( HTML, CSS, React, Next.js, Vite, Tailwind CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 486.3701 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 12 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Backend & Cloud:) Tj /F1 11 Tf ( Supabase \(Auth, PostgreSQL\), Firebase, REST APIs, JSON) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 471.3701 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 12 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Tools:) Tj /F1 11 Tf ( Linux, Bash scripting, Git, GitHub, VS Code, Arduino / ESP8266 \(IoT\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 446.3701 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 443.3701 cm
+q
+1 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 481.2283 0 l S
+Q
+Q
+q
+1 0 0 1 51.02362 422.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (AnnSetu) Tj /F1 11 Tf (: Surplus Food Redistribution Platform) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 74.35916 0 Td (React, Supabase) Tj T* -74.35916 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 392.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (Web platform connecting food donors with receivers, with separate donor, receiver and admin) Tj T* (dashboards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 362.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (Supabase authentication \(email and Google sign-in\) and a SQL database storing donations and) Tj T* (live impact numbers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 359.3701 cm
+Q
+q
+1 0 0 1 51.02362 343.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Sanketak) Tj /F1 11 Tf (: Accident Detection System \(team project\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 27.89516 0 Td (ESP8266, MPU6050, GPS) Tj T* -27.89516 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 313.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (IoT system for two-wheelers that detects crashes and falls with a motion sensor and tracks) Tj T* (location by GPS.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 283.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (15-second "I'm OK" cancel window, then alerts the guardian and emergency contacts with the) Tj T* (exact location.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 280.3701 cm
+Q
+q
+1 0 0 1 51.02362 264.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Verya) Tj /F1 11 Tf (: Student Success Analytics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL .384157 0 Td (React, Vite, Firebase, Supabase) Tj T* -0.384157 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 234.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (Tracks attendance and computes an explainable 0\226100 student success score from weighted) Tj T* (indicators such as marks, attendance and LMS activity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 231.3701 cm
+Q
+q
+1 0 0 1 51.02362 215.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (QuestShala) Tj /F1 11 Tf (: Interactive Learning Platform) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 49.29016 0 Td (React, Vite, Supabase) Tj T* -49.29016 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 185.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (Gamified learning app with grade-based content bands, a question library and selectable) Tj T* (learning characters.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 170.3701 cm
+q
+BT 1 0 0 1 2 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 11 Tf 15 TL (User accounts with Google sign-in, plus a local demo mode that works without an account.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 167.3701 cm
+Q
+q
+1 0 0 1 51.02362 151.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (ZEPHYRA) Tj /F1 11 Tf (: Product Website for a Wearable Air Purifier) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 19.98616 0 Td (Next.js, TypeScript, Tailwind) Tj T* -19.98616 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 121.3701 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL -0.023589 Tw (Marketing and download site for a smart wearable air purifier, with a Supabase-backed feedback) Tj T* 0 Tw (form.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 118.3701 cm
+Q
+q
+1 0 0 1 51.02362 102.3701 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf 0 0 0 rg (Developer Ecosystem Portfolio) Tj /F1 11 Tf (: Capstone) Tj T* ET
+Q
+Q
+q
+1 0 0 1 334.4882 1 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL 40.73216 0 Td (Linux, Bash, Python, Git) Tj T* -40.73216 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 72.37008 cm
+q
+BT 1 0 0 1 2 19 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 12 19 Tm /F1 11 Tf 15 TL (Bash automation scripts \(system report, backup, file organizer\) and a Python GitHub REST API) Tj T* (client.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 69.37008 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+BT
+1 0 0 1 59 61.37 Tm
+<7f> Tj
+T*
+ET
+BT
+/F1-0 11 Tf
+13.2 TL
+ET
+BT
+1 0 0 1 69 61.37 Tm
+(GitHub\072 ) Tj
+T*
+ET
+0.05 0.3 0.75 rg
+BT
+1 0 0 1 109.348 61.37 Tm
+(github\056com\057teenguyy\057DeveloperPortfolio) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2631
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gau`U>BALh(4Q"]3&M5YA611j+uE(g*9&ro$+?(oArE!F3hQs\\'j(>@4OQkX!J;gK?`i:N2pc6WA!H*IHMpr/?lpms!@obWu,0WZ,(T+Sq69s*lK9?`Y[Mbm.Et80J1?43=tfadg[iIP2bKUKkWWWh[@8BSA=`50\sP7]b&-[i`-D1H]88M!AE=ii7(gf4ahnK#%m(P%Tj:?d"r((10_P*`iCp@@eBf^Y7U^9]))kjn\sn7m6TEQG?6]3rdeE@J!J89rC/geCeK90-E-%4*7M6GE%Trt1WC\mb@h0FcJZ9\1Rbt,86%)o"[?E<9.D?Z6c<VP8HcnGr/Ncj;/@!#47N>?h!dlME?)=BG;b=()["8Wi6$6C2(o6[c%Ho&'E/m'&:2$]"+JQ,S?;"%B07<Jj6qeQ8A;fL#%<#AbsoQUR?(hb3ch=,C8s^NW=[aq=u@]gDBe;[:MA<AE,JG(!`R8,P::jX)D$&9;g"YH%iic6Xk"]nH9>^M]=#_r"hh/7Io+;D:hn6Y?e_h!ICcs,h#4Jio!hZ4E0i(5/2(gaGP(I<Ws_t#:k70,9ulM1?pP:MdGpescLFs6pg-c&>I`BK._MHAWpU4NJ:j)MCW\4b%`lBTQ%Wj?o2Ke7'I6O4+ZV)n$DlZf0i?AP94#iP:h6$T`\a54<>g`s.cUpC9;18m$<D(=)s.pWPYjZg899W>=dA/UWCX=n=-BkR:nMib,Z/l-HU1VrA4e*KOg)bdf:R`4231%BP'/.>Tj!"P8VMj),L.*/#K:+(p_$OQGW!ft151>%N0_nBN$Je*7@*<u>!?7:lUkK?"C]Ek_E7i!QMY3k)nu;n3Jak'IQ6FmlT&osYE/F1n-JHN&5ru(ge2S^pE??@>42Oc]m48-%:O=@P6*p&qAk9cC3A#3Y3VK^^[Ju<(tcMh4RkP_ZNIhK%dLK%&7L,fTn#^iZT4q"5'bP1X8V^nCq%G)jnHF.)17O]Y=Ogbc3<\TB`9cYoD-PU,V1Gt?Be8s$.d<=Z8lKPFlmL#r]#l7r=&M"cl3KKhgW)L*/l"dIm"]=Vqg-UcJ[sA]u)k[fs1;^PW-m=cGU3E>5VgA]?af%C_Y_-H+S&IpfroTTPXUSIDFF7STU#Ni#VVgU.!@+)%`uDCqcNL0$?Gf5$r9?WP<Nh^TZ,@ph"'PAJ?"Vj>Pour_V`YBu"A]d"%M1Hq@J@f0$41f0?mj?BJcL/;:jTA^7@K^5?e,R</Xuap],.WTF8WgX5)9!H4o%rRcY4@2-UeHn>eP(S)2W^#85eNB,>HI2thB<Bgn:7:ZV.L*L8N"0ST&s1GJ2#(2HhP,E!/5bo-+*+$K9)Y]e/%jmi_*hO'`4R_NL[.2tmGJhW!'NBA(;P\/mV<9gf.TtWS"ipR#?n=WErT_2U+f[qu<taA/T#)MF<%:23Q(jeb3%&I\7<+oX)L/.FLM]LdLP61qg-iNem.!L/L<_NZf\u(23L#*^]d%]AY`=4pg3Sj"`\>faJ=3idar)#]Z;k:aFl?dds%=o"+:=T,7f0hneg)gqCCAIQaDB"U8EC0>VVCtUXK\hB/!V:,SO&798I'C]>O-CMq)h0/FO%I^9jTZ66?G;@Pc/3+<4jh[;U4P0jBeCLe*dRL.!>L7Wa^kF,_PmNiO3^C:3VcsccaUiYQZM^\51F:P0gerHAtO,LbjkPL'8nEKr!?X=UtY_-RG`*R/PBM8\,Dm#2G/%odnuUi+h$Of'`Os'<#ZXk6J!S#FcbGAmBjio'S8#bY^o-),ZLHQC![=+u?=*#;_P+CBbG#GjQ<(9_*q:8s!SgD%Uj'#6&_@m;i=iSc2u($/=o@9K5](\*LdFnF?HqO:[^c%_<539*7#/J`J5D[LL*d+sNkZC#H6]0h7P2FMLgCS#eN0b-k#/rm34Pf]+5E=:`m13SGiD4\\/9=HN\7F?L4mW['kZ@DGFJ;DaO!TqprH4kgM@dq2NHDemRDC"1kkp,FuOf/l2@j-iJ'PX:\!:!]7bNGLc&_&m5`.+=A+YU5CZZRr3u;9?45AASMe9^i+L8EZDXD>'VReS.T&A6C4H*YK2U/>Vh%XeV?koQ9C\<NB&KlQ-p*[_T<LZN9g/6E-]<j9O%YXlior@L+2(K'>sUhTF.P9dd;sXo'(ChZN<Gil?UcpQ&"dT+e_9UnBN$.HDG+P-So@iEVHY]3;&<%[7m1;o2Fl3;B?kV)(P8Vh0_)NBE%X-Mt^0p=LW8g3KUH4Eb*q6/Qq*&r26>T;8VqPD!"RP7R@;4p1*DK@EI9LD1,&O+NkVX,!\!2I>Y4mcLHHPhgU`G*%6_DkE#>ruR3Xrc'm,cb?[BBpC+AJl>5Ueg1TQ01\JOdKW[d\.T]Qi]LJQ6Sn*'=t[6^RI.e(4.Fp;S_Dh?![jP6",pmQACo7rqu%)c-$4$\=CBsJBniI3a`:-Sf^XMDLet>2G_/`mjk:BfVXiIEVs[LpK2S'[VY]Vu0NNUg%]$!&f'Ya(=R1A+K(e:T$kp?-O2kM():'bH&*$;\9#V[>.:61hi&WGZGD8p`4"S(>C7@!PeisYjTXM2W5ASE?B5")=]P)VFAt12VdTN&H@*+*X5Qe);%@GN_JVuNsoKObXc?]@\XdQo2Zc+hD,WWi-ib'q")WCAk0)c5)k5)m~>endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 xref
-0 11
+0 12
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000499 00000 n 
-0000000704 00000 n 
-0000000932 00000 n 
-0000001000 00000 n 
-0000001297 00000 n 
-0000001356 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000425 00000 n 
+0000000618 00000 n 
+0000000850 00000 n 
+0000001058 00000 n 
+0000009803 00000 n 
+0000009910 00000 n 
+0000010018 00000 n 
 trailer
 <<
-/ID 
-[<6bfe88d45cf5f8b1a195efc442ef7f7e><6bfe88d45cf5f8b1a195efc442ef7f7e>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
+/Size 12
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-4079
+10131
 %%EOF
