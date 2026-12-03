@@ -1,0 +1,6 @@
+{
+  "name": "Tanishk Choudhary",
+  "repos": 9,
+  "followers": 0,
+  "joined": "2026-10-01T09:26:43Z"
+}
