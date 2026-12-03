@@ -1,0 +1,24 @@
+==================================================
+ SYSTEM INFORMATION REPORT
+ Name: Tanishk Choudhary | Roll No: 2601730254
+ Date: 03 December 2026, 06:51:59
+==================================================
+
+--- CPU ---
+CPU Model : 13th Gen Intel(R) Core(TM) i5-13450HX
+Cores     : 8 physical cores (16 threads)
+
+--- Memory ---
+Total RAM : 7.6Gi
+Used RAM  : 568Mi
+Available : 7.1Gi
+
+--- Top 3 Processes by CPU Usage ---
+PID      USER     %CPU   COMMAND
+926      beast_1  0.2    bash
+1        root     0.1    systemd
+630      polkitd  0.0    polkitd
+
+==================================================
+Report generated successfully.
+==================================================
